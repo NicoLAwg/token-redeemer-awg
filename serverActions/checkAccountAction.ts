@@ -14,6 +14,8 @@ interface Props {
 export const checkAccountAction = async( values: {}): Promise<Props> =>{
 
         
+    // La URL podras reeemplazarla por un parametro del .ENV
+    //Tambien podrias usar el adapter de axios pero no se si ahora te conviene
   const res = await fetch(`https://iac.awg.digital/subscription/1572/status`, {
     method: 'POST',
     headers: {
